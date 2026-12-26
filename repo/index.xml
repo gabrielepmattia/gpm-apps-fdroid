@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="utf-8"?><fdroid><repo icon="icon.png" name="gpm apps" pubkey="308204f3308202dba003020102020861a30cf15ab4ae60300d06092a864886f70d01010b050030273110300e060355040b1307462d44726f6964311330110603550403130a67706d2d6664726f69643020170d3236303831353037343930345a180f32303533313233313037343930345a30273110300e060355040b1307462d44726f6964311330110603550403130a67706d2d6664726f696430820222300d06092a864886f70d01010105000382020f003082020a0282020100bc5f159c05fefdd2e7ce00ed767f1ac8e73606b2ac81a7f44da0b37d13ce1bfd06b86ada9e80f7eff1f14cd3d4d47ad4109c1fdf5ba92daa677d5415fc999c28fa7993050395b8419562511ea4f8cbe7a540ad1606b2ceea3d0ab7f770438acd6af473c8057b2261a17aea20341fbce2518fdeea5a12f04e3f12b5416d33bea2bfbb2d3f99e0281948ff5b02ae7e0efff5aa6b083ac56cf55e504c0ba3116edddb714fc6273b7543ff387ecd8eb51c50625253b64d1648c7046a2789b91fa93f8b575741a0f171d5531bb72cd2d59cfc88d044992ede64ba8ffe77b4fe27ede2ef5a375e1cd6603ca45dfec5e9e38c1b837ed49fd4d1a525e1ffea5e53e2125dffddc51c83ebd9e8b359241098abef4218caf84fb22b4c825231e5453af5c6572f0cce2c45fe149765fc4f2831ab4a281f5a348292ab9885572b72e2152aa826483752a3ef8c7d24b4e50775fd665768a0472c1105fbed91b046c981a4c1da5767b2833019d0d369d70cee02f7c26875bf7e9a6db1a622fc087bac066b983acc1d39ad77f116bdce65f59187536b6a6f445c09e731e8a1064e2b0ef6113ef7e9c6b8ab0d131f59f3167d0b952f0103bf763ce56061865940505cd90627614f8e9c950777fde4e756204a4fb4922cafb0fed8b042f9667345c968fe480831203c74b830036b6a99e1feefe68ffc206e3b527596fb4d74781a3b10b1101f1353010203010001a321301f301d0603551d0e04160414945a93bdbd6c1e472c8f457aac567b2845fef35d300d06092a864886f70d01010b050003820201007ee6c95637e50e585a2dfd258abd0f7cadd2f8e3ae110202cbf4c05fcb0447736c256ee2ee97d9f9a445ebe0b927c6a2ab6460d0d8233d33a459f2239fc0cb0a1f437a35f47efa02f5ce4e1ab35e12dda06539b1fd5682524c42eba0f9d02bcac24d45d1811c8cf90e801d95f5e034a0eb04d0b495b603dcd9b838fb70029b8d1a3fae0ed5234788f6e80286a5901c6fe92e5b0a4988cd9e670b3de0156c8cd60bccab270380f09b9e254a21881875cca909e99ddda690230a731f8677a418e579ef412c5538ab9f147c5ba9c92b44cd6ad0ba891c83a5c96df874ccef2186d8ee167fb0e1b139d2770ea7efe95c4708770312e4b5ba473e3d329f46dbebcdbd5eaf1624cf343c9f8b2136602531e0963317eb5c13e4cd4c006ec4db7dc0b48bf36860f8f6b7e1f2d8293d4a7b95c529b4e989c6a6474509ba52d7a6cc564b78c2504b5d2e19badfc946dd14a3c02e4df3cbb3a665fe3b0ab203ca72db73b218dd53f6c56c0de10880832fbaeb5242be61b1c98a16b2ed9b9aa9a99d2206f316be2e855786421dd4b02c1e5b01e3882b94bdc77df6009c485357881627a73357ed9de1169b09631586e277d6d6d2ee2a47a5045660a8b321b7ad7b5c58b3823a7cffcbdf3a2a24bdd0075a2dcf7ecfe180c43c3ec683dfa5585727c64e5360e6822d3369996f25912cb94e47cb7d917f941f3c98ed8fdbb60471b0c38bc63bcb" timestamp="1798309061" url="https://fdroid.gpm-apps.com/repo" version="20002"><description>Apps built and signed by their developer. These are binary builds — the source is not published, so this is a repository of its own and not part of f-droid.org. The builds served here carry no Google dependency: no Play Billing, no Firebase.</description><mirror>https://gabrielepmattia.github.io/gpm-apps-fdroid/repo</mirror><mirror>https://fdroid-mirror.gpm-apps.com/repo</mirror></repo><application id="name.gpm.arrangelet"><id>name.gpm.arrangelet</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>arrangelet</name><summary>Organise things with friends: dates, polls, who brings what, shared costs</summary><desc>arrangelet is where a group of friends organises something together: a dinner, a weekend away,
+a party. Each plan is a **juice**: the people in it, and the modules that settle one question
+each, so the decisions stop getting lost in the group chat.
+
+Modules anyone can add:
+
+* **Survey** — a question with options; one vote or several, changeable or not, open to new
+  options or not, closing by hand or at a set time.
+* **Ideas board** — post ideas, vote them up or down, discuss each one.
+* **Dates** — candidate days, everybody answers yes, maybe or no, the best day is marked and an
+  admin fixes it.
+* **Notes** — what everybody needs to know: the address, the wifi, the times.
+
+Pro modules, which everybody in the juice uses for free once somebody with Pro adds them:
+
+* **Things to bring** — items with a quantity, and who brings how many.
+* **Expenses** — who paid what for whom, the balances, and the payments that settle
+  everybody. It records money, it never moves it.
+* **Rides** — cars with free seats, who goes with whom, and who still has no ride.
+* **Tasks** — things to do, who does them and by when.
+
+Invite people with a link. Sign in with an address and a mailed code; joining, voting,
+answering and everything else a member does is free. Adding a Pro module needs a subscription
+or a licence, which a donation does not give.
+
+**This build has no Google libraries in it**: no Play Billing, no Firebase, no Google sign-in
+and no push notifications.
+
+This build sends two things to the developer's own server: crash reports, and a count of
+installs and updates. Nothing goes to Google, and no analytics company is involved. Both are on
+by default, are explained on the first launch before anything is sent, and can be turned off
+there or in Settings. The privacy policy has the details.
+
+Android 8 and later.</desc><license>Proprietary</license><categories>Time</categories><category>Time</category><web>https://arrangelet.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://arrangelet.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>50</marketvercode><antifeatures>NonFreeNet,Tracking</antifeatures><package><version>2026.12.5</version><versioncode>50</versioncode><apkname>name.gpm.arrangelet_50.apk</apkname><hash type="sha256">e0cbb1ab1ad7ec238e0ba77df66886ea79d55a79af87e6237fb80b96b1af4c5a</hash><size>3900144</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>d0ea37fb0d92adbd24a1f1a31d1f8bad</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.arrangelet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.4</version><versioncode>40</versioncode><apkname>name.gpm.arrangelet_40.apk</apkname><hash type="sha256">4ec56e2a6ad32577ab6a1c890f0cde4e2b1646d5f1cf62a2dfd5d2d6d3f30ac3</hash><size>3900144</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>d0ea37fb0d92adbd24a1f1a31d1f8bad</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.arrangelet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.3</version><versioncode>30</versioncode><apkname>name.gpm.arrangelet_30.apk</apkname><hash type="sha256">0d9c995a31787111fa24781d717d7eaf7275f195a2cbdbd39b4ecc27e50febcd</hash><size>3900144</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>d0ea37fb0d92adbd24a1f1a31d1f8bad</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.arrangelet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.bandcue"><id>name.gpm.bandcue</id><added>2026-12-12</added><lastupdated>2026-12-25</lastupdated><name>bandcue</name><summary>Chord sheets that scroll themselves, for the whole band</summary><desc>bandcue puts a chord sheet on a screen on a stage: cached, scrolling by itself at the speed
+of the song, with the same sheet in every hand in the band.
+
+A guitarist on a stage has both hands busy and a phone on a stand. A browser tab needs a
+signal that a basement rehearsal room, a club with a metal roof and a festival field do not
+have; a PDF never scrolls itself; and paper is fine until there are forty songs and a wind.
+Underneath all three, the band is not on the same version: somebody transposed the song down
+a tone on Tuesday and two of the four still have the old key on Saturday.
+
+So: the songs live on the device and open with the radios off. The scroll is continuous and
+set in the unit a musician actually knows — how long the song is — so it survives a change
+of font size, a rotation and a transposition that reflows a line. And the band's book is one
+file per song in a folder the band already syncs, in ChordPro any other app can read.
+
+A band shares a library rather than a room: the Band tab lists the bands you are in, and
+opening a song from one asks whether you are playing it together. Everybody else's phone
+tunes in on its own and scrolls with you, and whoever starts chooses whether they alone may
+move it or anybody in the band can.
+
+**bandcue never fetches a chord sheet on its own.** Songs get in because you put them there:
+typed, pasted, opened from a file, shared from your own browser, or found through the search
+the app runs *for you and at your request*, where you read the result and decide whether to
+keep it. There is no catalogue in here, nothing to browse, and no song of anybody else's
+waiting to be found.
+
+**This build has no Google libraries in it at all** — no Play Billing and no Firebase.
+This build sends two things to the developer's own server:
+crash reports, and a count of installs and updates. Nothing goes to Google, and no analytics
+company is involved. Both are on by default, are explained on the first launch before anything
+is sent, and can be turned off there or in Settings. The privacy policy has the details.
+
+Everything that stays on your phone is free and unlimited, and what is asked for in return is a
+donation, once a week, on a notification channel that can be silenced in two taps. Your cloud
+library and starting a band run on bandcue's server and need a subscription or a licence, which
+a donation does not give; joining somebody else's band is free.
+
+It is published here as a beta, ahead of the stable on Google Play.</desc><license>Proprietary</license><categories>Multimedia</categories><category>Multimedia</category><web>https://bandcue.gpm-apps.com</web><source></source><tracker></tracker><author>gpm-apps</author><marketversion></marketversion><marketvercode>267</marketvercode><antifeatures>Tracking</antifeatures><package><version>2026.12.7</version><versioncode>267</versioncode><apkname>name.gpm.bandcue_267.apk</apkname><hash type="sha256">bccf558872dd0dd6fb969bbf4b90d4894176170d0f1c69ba01e59f608872b4b9</hash><size>6793093</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-25</added><sig>9d147fd0271ff4978812ed8bd9b3b1c7</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,WAKE_LOCK,name.gpm.bandcue.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.6</version><versioncode>257</versioncode><apkname>name.gpm.bandcue_257.apk</apkname><hash type="sha256">33bdb2fa0e5e6d46ac00cbdf6af7147452615ee765169be8c04da67de6636dd1</hash><size>6439437</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-15</added><sig>9d147fd0271ff4978812ed8bd9b3b1c7</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,WAKE_LOCK,name.gpm.bandcue.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.5</version><versioncode>247</versioncode><apkname>name.gpm.bandcue_247.apk</apkname><hash type="sha256">1f803797999859693c2d8cc08663b3b151660cdb2e469b40b1b3b57dd2ec0754</hash><size>6438101</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-12</added><sig>9d147fd0271ff4978812ed8bd9b3b1c7</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,WAKE_LOCK,name.gpm.bandcue.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.batbrief"><id>name.gpm.batbrief</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>batbrief</name><summary>Turns an Android bug report into what to fix</summary><desc>batbrief reads a bug report off your phone and tells you what is draining the
+battery — not as a wall of graphs, but as conclusions you can act on.
+
+Feed it a bugreport.zip (Developer options → Bug report → Full report → Share) and
+every screen answers the same question in three parts: a claim, the numbers behind
+it, and the setting that acts on it.
+
+It works from the coulomb counter rather than the battery percentage, so it can tell
+you how much of the drain happened while you were not using the phone — which is
+where nearly all of the recoverable charge is — whether the idle drain is the same
+day and night, whether the phone ever actually slept, and if it did not, whether an
+app held a wakelock or the hardware kept waking the CPU. It also reports what was
+downloaded in the background, what scanned continuously, which app ran a storm of
+jobs, and how much capacity the battery has left.
+
+It reads an already unzipped bug report too, and a plain
+`adb shell dumpsys batterystats` dump, which Battery Historian cannot read at all.
+
+Your bug report never leaves the phone. It is unpacked into the app\'s own cache,
+analysed there, and deleted when you close it; nothing in the app sends one anywhere.
+Apart from one read-only fetch of the public supporters list, which carries no identifier,
+the only network requests this build makes are the two below.
+
+This build sends two things to the developer's own server:
+crash reports, and a count of installs and updates. Nothing goes to Google, and no analytics
+company is involved. Both are on by default, are explained on the first launch before anything
+is sent, and can be turned off there or in Settings. The privacy policy has the details.
+
+batbrief has a paid tier — automatic capture and analysis on a schedule you set, a
+personal baseline, and before/after comparisons. It cannot be bought in this build:
+there is no store client here. If you bought it in the Play version, it stays
+unlocked.</desc><license>Proprietary</license><categories>System</categories><category>System</category><web>https://batbrief.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://batbrief.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>318</marketvercode><antifeatures>Tracking</antifeatures><package><version>2026.12.17</version><versioncode>318</versioncode><apkname>name.gpm.batbrief_318.apk</apkname><hash type="sha256">88963c5f33553e49b777dc6fefef962e5c4c787056d884d4d9a5be2ba199aa47</hash><size>4099351</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>bac4a93eb5e32d8045b1eeb023f6b33a</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,moe.shizuku.manager.permission.API_V23,name.gpm.batbrief.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.16</version><versioncode>308</versioncode><apkname>name.gpm.batbrief_308.apk</apkname><hash type="sha256">b355703fa85ceecbfeb887ab58d291ff27f43e3b023ad79da4770b4cb778bd89</hash><size>4098867</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>bac4a93eb5e32d8045b1eeb023f6b33a</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,moe.shizuku.manager.permission.API_V23,name.gpm.batbrief.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.15</version><versioncode>298</versioncode><apkname>name.gpm.batbrief_298.apk</apkname><hash type="sha256">ce8478fdfc7537434039ac77e2ad194bd848631014405531242846b69057bc4d</hash><size>4096539</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>bac4a93eb5e32d8045b1eeb023f6b33a</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,moe.shizuku.manager.permission.API_V23,name.gpm.batbrief.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.consolet"><id>name.gpm.consolet</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>consolet</name><summary>Your machines on one screen: status, Wake-on-LAN, KVM, and SSH built for tmux.</summary><desc>consolet puts every machine you own on one screen: whether it is on, how busy it is, a way to wake it, its physical screen and a shell. A machine is one card, however you reach it: the KVM when it is off or broken, SSH when it is up. It is made for homelabs and for machines you are not sitting at, on mobile data, through a VPN such as Tailscale.
+
+IS IT ON, AND HOW BUSY
+
+CPU, memory and network of a Linux machine, read over SSH with nothing to install. Windows reports through the consolet command-line tool.
+
+WAKE IT FROM ANYWHERE
+
+A magic packet cannot cross a VPN, so each machine has a wake route, tried in the order you choose: its own KVM, another always-on machine on its network such as a NAS or a router, or this phone on the same Wi-Fi. You see the route in use; if nothing answers, the app offers the next.
+
+ITS PHYSICAL SCREEN
+
+PiKVM and JetKVM open in the app through their web interface, so a machine that will not boot is still reachable. A PiKVM card also shows a preview of the screen and the real power light, and can switch the machine on and off where ATX is wired.
+
+A TERMINAL MADE FOR TMUX AND BYOBU
+
+The app knows whether it is looking at tmux, byobu or a plain shell. Sessions appear as a list. Windows are real tabs: tap, swipe, long-press to rename or close.
+
+KEYS THAT FOLLOW WHAT IS RUNNING
+
+The bar above the keyboard follows the context: byobu's F2, F3 and F4, the same actions as prefix sequences under tmux, latching ctrl and alt in a shell, and every set can be changed. A real text field above the keys keeps your keyboard's swipe, autocorrect and voice typing and sends a long prompt as one paste; with an agent such as Claude Code, tapping the terminal opens it.
+
+FOR CLAUDE CODE
+
+When Claude Code asks you to run a command or open a link, it is already on your clipboard, even one split across lines. A permission question becomes a card with big buttons. Nothing ever runs by itself: a command still waits for your enter. While a session is open, a notification tells you Claude is waiting; with no push service, nothing arrives when the app is not connected.
+
+THE PASSWORDS YOU TYPE EVERY TIME
+
+Save a machine's disk or login password. They stay encrypted on your phone (except a KVM login you send to your relay) and, with your fingerprint, consolet types them through the KVM or into a LUKS unlock prompt over SSH. You watch the screen and you press enter.
+
+THE COMMAND-LINE TOOL AND THE RELAY
+
+consolet is also one small, optional program for Linux and Windows, fit for a NAS or a router. Over SSH, with no daemon and no account, it sends the wake packet from that network, lists what is on it and reports a machine's status. As consolet relay, on an always-on Linux machine at home, it watches that home's machines all the time: paired once, over an end-to-end encrypted channel, the app finds it on your Wi-Fi and reads its cards from it at home, over your tailnet or, with Pro, through our server, which sees who connects but cannot read the sealed channel. Wake, Reboot and Shut down go through it. It reads your KVMs too (a PiKVM's lights and picture, a JetKVM's DC reading) and presses a PiKVM's ATX. A KVM login you agree to send reaches it sealed; it can open it. It links to our server only when needed; --no-backend stops that.
+
+SYNC BETWEEN YOUR PHONES (PRO)
+
+Off until you turn it on. It keeps your machines, their host keys and your vault of keys and passwords the same on every phone you add, end-to-end encrypted: everything is sealed on your phone, and the server keeps only what it cannot read. Nobody can recover your passphrase or recovery code for you.
+
+YOUR MACHINES STAY YOURS
+
+You need no account to use consolet; your machines, hosts, keys, passwords and sessions reach no service of ours in a form it can read. An account (an emailed code) is needed only for sync and to read the answers to your reports. No ads, no tracking.
+
+This build contains no Google Play services and no Firebase: it sends no crash reports and no usage statistics.
+
+consolet is an independent app, not affiliated with PiKVM, JetKVM, Tailscale or Anthropic.</desc><license>Proprietary</license><categories>System,Internet</categories><category>System</category><web>https://consolet.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://consolet.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>411</marketvercode><package><version>2026.12.15</version><versioncode>411</versioncode><apkname>name.gpm.consolet_411.apk</apkname><hash type="sha256">bcb45d897081eb62b925dc47f7a474465ff6e2b2a1147bdb073583d1115963e5</hash><size>24464037</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>fa00b0795dcc4e666b9c0c85a9a9ae5d</sig><permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,name.gpm.consolet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a</nativecode></package><package><version>2026.12.15</version><versioncode>410</versioncode><apkname>name.gpm.consolet_410.apk</apkname><hash type="sha256">e734efbbca7dfeebcd94ac0a04eac8ec4174f1dcbebacc34b80ba20fe418821a</hash><size>18138387</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>fa00b0795dcc4e666b9c0c85a9a9ae5d</sig><permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,name.gpm.consolet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>armeabi-v7a</nativecode></package><package><version>2026.12.14</version><versioncode>401</versioncode><apkname>name.gpm.consolet_401.apk</apkname><hash type="sha256">09617b59deab9ee12632ed71d58585b221b765a620cf2c500312642a87cf9e01</hash><size>24464037</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>fa00b0795dcc4e666b9c0c85a9a9ae5d</sig><permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,name.gpm.consolet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a</nativecode></package><package><version>2026.12.14</version><versioncode>400</versioncode><apkname>name.gpm.consolet_400.apk</apkname><hash type="sha256">2c5761dc0bf3e35a2febb9fb65dce9294b07e0ffb4363075fb1d447ad360ad7b</hash><size>18138387</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>fa00b0795dcc4e666b9c0c85a9a9ae5d</sig><permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,name.gpm.consolet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>armeabi-v7a</nativecode></package><package><version>2026.12.13</version><versioncode>391</versioncode><apkname>name.gpm.consolet_391.apk</apkname><hash type="sha256">0befd6afd873824078fb9a80a71ffe9b3fd2683133b51faf0f5cd758b116f27c</hash><size>24461921</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>fa00b0795dcc4e666b9c0c85a9a9ae5d</sig><permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,name.gpm.consolet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a</nativecode></package></application><application id="com.gabrielepmattia.ilias"><id>com.gabrielepmattia.ilias</id><added>2026-12-22</added><lastupdated>2026-12-26</lastupdated><name>daili</name><summary>Iliad account balance, renewal date, options and voicemail, without the carrier's site</summary><desc>daili is an unofficial client for your Iliad mobile account: balance, renewal date,
+consumption and voicemail, read the same way the carrier's own customer area shows them —
+without opening a browser and logging in again.
+
+Not affiliated with, authorised, sponsored or promoted by Iliad or any other carrier. It reads
+the same pages you would reach yourself, with your own credentials, and it does not replace
+the carrier's site, which stays the reference if something looks wrong.
+
+What it shows: account credit and the current offer, renewal date, remaining calls/SMS/data
+split Italy and abroad, recent calls and messages, options and voice services, voicemail you
+can listen to and share without dialling into the carrier's menu, home-screen widgets, and
+more than one account at once.
+
+This build has no Google Play Billing and no Firebase in it.
+This build sends two things to the developer's own server:
+crash reports, and a count of installs and updates. Nothing goes to Google, and no analytics
+company is involved. Both are on by default, are explained on the first launch before anything
+is sent, and can be turned off there or in Settings. The privacy policy has the details.
+Apart from those two, what leaves the device leaves because you sent it.
+
+Every feature is unlocked; if daili is
+useful to you, the donation reminder in it — once a week, silenceable in two taps — is what
+keeps it maintained.
+
+Your carrier credentials are encrypted on the phone with a key generated and held by Android
+itself, sent only to your carrier's own site to sign you in, and never saved in any cloud:
+Android's own backup is switched off for the whole app. Apart from the crash reports and the
+install count above, there is no daili server.</desc><license>Proprietary</license><categories>Money,Phone &amp; SMS</categories><category>Money</category><web>https://daili.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://daili.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>248</marketvercode><antifeatures>Tracking</antifeatures><package><version>2026.12.11</version><versioncode>248</versioncode><apkname>com.gabrielepmattia.ilias_248.apk</apkname><hash type="sha256">aca8f423e49a0c6d0ca2c1f703241fe01bfdf92e05d42d13e5254a8ebcc92aff</hash><size>5629499</size><sdkver>23</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>93c84578bb3565dc7992e262af01948d</sig><permissions>ACCESS_NETWORK_STATE,CHANGE_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,READ_CONTACTS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,com.gabrielepmattia.ilias.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><uses-permission maxSdkVersion="32" name="android.permission.READ_EXTERNAL_STORAGE"/><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.10</version><versioncode>238</versioncode><apkname>com.gabrielepmattia.ilias_238.apk</apkname><hash type="sha256">2ea435c5ec9e624c378e0291a7f27794b77c2f26a858d7700b6811938be2f0a1</hash><size>5629515</size><sdkver>23</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>93c84578bb3565dc7992e262af01948d</sig><permissions>ACCESS_NETWORK_STATE,CHANGE_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,READ_CONTACTS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,com.gabrielepmattia.ilias.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><uses-permission maxSdkVersion="32" name="android.permission.READ_EXTERNAL_STORAGE"/><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.8</version><versioncode>218</versioncode><apkname>com.gabrielepmattia.ilias_218.apk</apkname><hash type="sha256">04df734209775427424afa0a18144387a0ad7c8608a86009ea35c792403ec0e9</hash><size>5516823</size><sdkver>23</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-23</added><sig>93c84578bb3565dc7992e262af01948d</sig><permissions>ACCESS_NETWORK_STATE,CHANGE_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,READ_CONTACTS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,com.gabrielepmattia.ilias.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><uses-permission maxSdkVersion="32" name="android.permission.READ_EXTERNAL_STORAGE"/><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.7</version><versioncode>208</versioncode><apkname>com.gabrielepmattia.ilias_208.apk</apkname><hash type="sha256">92834b6d19d128aa5938de8114ac5dc74d284ce25ab79f589690da5bb9ae688f</hash><size>5516717</size><sdkver>23</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-22</added><sig>93c84578bb3565dc7992e262af01948d</sig><permissions>ACCESS_NETWORK_STATE,CHANGE_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,READ_CONTACTS,READ_EXTERNAL_STORAGE,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,com.gabrielepmattia.ilias.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><uses-permission maxSdkVersion="32" name="android.permission.READ_EXTERNAL_STORAGE"/><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.dnsetter"><id>name.gpm.dnsetter</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>dnsetter</name><summary>Turns Private DNS off while a VPN is up, and back on after</summary><desc>Android's Private DNS and a VPN do not get along: bring the tunnel up and name resolution
+stops behaving — internal names go unresolved, and the setting that fixes it is turning
+Private DNS off. Turn it off and forget, and your DNS is in the clear on the next café Wi-Fi.
+
+dnsetter watches for the VPN and switches Private DNS off while it is up, then puts it back
+exactly as it was — hostname included — when the VPN goes away. Set your phone down and it
+keeps doing that; change Private DNS by hand while the tunnel is up and it takes that as your
+new intent and stops switching.
+
+A rule per VPN app, because not every VPN collides with Private DNS: a commercial one with its
+own public resolver is perfectly happy alongside it, while a tunnel with names of its own is
+not. Android does not reliably tell an ordinary app which tunnel is up, so where it does not,
+dnsetter assumes the only VPN app you have installed and labels that as an assumption — and
+with two installed and neither named, your default rule applies rather than a guess.
+
+A Quick Settings tile for the times you want to decide yourself: off from the shade, tap again
+and your setting comes back.
+
+It needs one permission that no dialog can grant: WRITE_SECURE_SETTINGS. There are three ways
+to give it, and the app's first screen is all three: from a computer with ADB, from the phone
+alone over wireless debugging, or — with no shell at all — through Shizuku, which dnsetter now
+integrates. With Shizuku running it is one tap, and afterwards the app holds the permission in
+its own right: Shizuku can be stopped or uninstalled and nothing changes. Until the permission
+lands the app is inert and says so rather than pretending to work.
+
+It never creates a VPN of its own, since Android allows one at a time and taking it would
+defeat the point. Every change it makes is read back before it is reported, because some
+manufacturer skins quietly ignore the write, and an app that claims a switch it did not make
+leaves you resolving in the clear believing you are not.
+
+Your DNS, your VPN, your rules and your settings are not among the things the app sends. It
+asks for internet access for three things: the report screen and the messages screen under
+Info, which send what you type, when you press send; and
+the crash reports and install count described next. The first beta declared no internet
+permission at all; that is what changed.
+
+This build sends two things to the developer's own server:
+crash reports, and a count of installs and updates. Nothing goes to Google, and no analytics
+company is involved. Both are on by default, are explained on the first launch before anything
+is sent, and can be turned off there or in Settings. The privacy policy has the details.
+
+A crash report never contains logs, anything you wrote or stored in the app, or location. An
+error message could still mention something the app was handling, which is why messages are
+masked before they are sent.
+
+There is no paywall in this build. Every feature is open, including the per-VPN rules that are
+Pro on Google Play, and what is asked instead is a donation — once a week, on a notification
+you can silence in two taps, which takes nothing away because nothing was held back.
+
+This is a beta. The collision it exists for is documented nowhere by Google: it is a
+first-hand observation on one phone with one tunnel, and this build has not yet been run
+against any other. That is what the beta is for.</desc><license>Proprietary</license><categories>System</categories><category>System</category><web>https://dnsetter.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://dnsetter.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>362</marketvercode><antifeatures>Tracking</antifeatures><package><version>2026.12.13</version><versioncode>362</versioncode><apkname>name.gpm.dnsetter_362.apk</apkname><hash type="sha256">8d4701a029f41943192e2cbd9b8a9a616de168582a5c4711e9bf3310f38881e0</hash><size>4810243</size><sdkver>28</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>71aede2a20d9d8975d7222b4e98b6ddc</sig><permissions>ACCESS_BACKGROUND_LOCATION,ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,WRITE_SECURE_SETTINGS,moe.shizuku.manager.permission.API_V23,name.gpm.dnsetter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.11</version><versioncode>342</versioncode><apkname>name.gpm.dnsetter_342.apk</apkname><hash type="sha256">39c3c4d44172cafdde03f3994a041975a1a837ee387a7a874c574eef341e25a1</hash><size>4810251</size><sdkver>28</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>71aede2a20d9d8975d7222b4e98b6ddc</sig><permissions>ACCESS_BACKGROUND_LOCATION,ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,WRITE_SECURE_SETTINGS,moe.shizuku.manager.permission.API_V23,name.gpm.dnsetter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.10</version><versioncode>332</versioncode><apkname>name.gpm.dnsetter_332.apk</apkname><hash type="sha256">6677b840b00d737e814e65bb8ea41efcbeb2825606066805f6c6ae5c906c9433</hash><size>4810251</size><sdkver>28</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>71aede2a20d9d8975d7222b4e98b6ddc</sig><permissions>ACCESS_BACKGROUND_LOCATION,ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,WRITE_SECURE_SETTINGS,moe.shizuku.manager.permission.API_V23,name.gpm.dnsetter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.equalet"><id>name.gpm.equalet</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>equalet</name><summary>Measure a TV or speaker with your phone and get its equalizer settings</summary><desc>equalet measures how a TV, a soundbar, a Bluetooth speaker or a pair of PC speakers really
+sounds where you sit, with your phone's microphone, and tells you what to set on the device's
+own equalizer to bring it toward a balanced curve.
+
+What it does:
+
+* **Three ways to play the test.** Through this phone, over Bluetooth or a cable; from
+  equalet-app.gpm-apps.com, opened in the TV's or the PC's browser, which the phone drives once
+  you type the code the page shows; or from a WAV or FLAC file made on the phone, for a TV that
+  plays from a USB stick. The phone listens, and starts when it hears the test.
+* **Volume check.** A meter says when the level is right before you measure.
+* **Measurement.** About 25 seconds. The response is drawn against a target, and what lies
+  outside the band where a phone's microphone can be trusted is hatched and never corrected.
+* **Targets.** Music, Flat, Home theater, Film, Dialogue, Bluetooth speaker, Desk speakers and
+  Night, each shown as its curve, with your own taste for bass and treble; or your own target,
+  drawn at ten points from one of them.
+* **Equalizer settings.** Say what equalizer the device has (a TV's five bands, a graphic one
+  of 4 to 24 bands, bass and treble, a parametric one of 1 to 20 filters, or describe its
+  sliders) and equalet gives the value for each slider or filter; a parametric one also copies
+  as text for Equalizer APO. Check measures again and shows how close the result came.
+* **Live.** What the microphone hears, as it hears it, on the same frequency scale as a
+  measurement, with pink noise from the phone when you want it. Nothing is recorded.
+* **Microphones.** A USB measuring microphone, with the calibration file that came with it, is
+  trusted across its file's range, not only where a phone's microphone is; the phone's own
+  microphones can be chosen too, by where they are on it.
+* **On the phone.** Devices and measurements are kept on the phone. The recording is analysed
+  there and thrown away; nothing the microphone hears is sent anywhere.
+
+Not there yet: a catalogue of device models, Cast and DLNA, exporting filters for a PC, and
+languages other than English.
+
+No advertising, no analytics, and no account needed.</desc><license>Proprietary</license><categories>Multimedia</categories><category>Multimedia</category><web>https://equalet.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://equalet.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>164</marketvercode><antifeatures>NonFreeNet</antifeatures><package><version>2026.12.17</version><versioncode>164</versioncode><apkname>name.gpm.equalet_164.apk</apkname><hash type="sha256">9016f3c4086e6df6909b7748721b4b8ffe16cd1cd16cb6091d18fbcf06c4fc3b</hash><size>2788936</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>9d7c88ae8f41553a363278529ba69de0</sig><permissions>ACCESS_NETWORK_STATE,CHANGE_WIFI_MULTICAST_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,WAKE_LOCK,name.gpm.equalet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode><features>android.hardware.microphone</features></package><package><version>2026.12.16</version><versioncode>154</versioncode><apkname>name.gpm.equalet_154.apk</apkname><hash type="sha256">86dc28a8378ce8b92236e755756b046bc3b4f36d10a02d252fda43d48712a211</hash><size>2788936</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>9d7c88ae8f41553a363278529ba69de0</sig><permissions>ACCESS_NETWORK_STATE,CHANGE_WIFI_MULTICAST_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,WAKE_LOCK,name.gpm.equalet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode><features>android.hardware.microphone</features></package><package><version>2026.12.15</version><versioncode>144</versioncode><apkname>name.gpm.equalet_144.apk</apkname><hash type="sha256">7f0158351d9eb248bb6520a100d7b67e04ab7bac0fc2d47d1ecdebef6ace44a3</hash><size>2788936</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>9d7c88ae8f41553a363278529ba69de0</sig><permissions>ACCESS_NETWORK_STATE,CHANGE_WIFI_MULTICAST_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,RECORD_AUDIO,WAKE_LOCK,name.gpm.equalet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode><features>android.hardware.microphone</features></package></application><application id="name.gpm.fastcompass"><id>name.gpm.fastcompass</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>fastcompass</name><summary>A compass that says how much to believe it</summary><desc>fastcompass is being built towards one idea: a number is worth nothing without where it came
+from and how much to trust it. **The compass is built; the altitude and the satellite view are
+not.**
+
+What it does today:
+
+* A compass that shows which way you are facing, which sensor the heading came from, and how
+  much of it to believe. A magnetic compass is wrong indoors, in a car and next to anything
+  magnetic, and the phone knows it — the sensor reports its own accuracy, that accuracy is part
+  of the dial, and when the sensor declares itself unreliable **the needle stops** rather than
+  pointing confidently at nothing.
+* It says magnetic north, and says so, because it does not yet correct for declination.
+* A way to write in and read the answer.
+
+What it does NOT do yet:
+
+* **No altitude.** The tab states what it will be and measures nothing. Getting it right means
+  correcting the GPS height, which is measured against a mathematical model of the Earth rather
+  than sea level — some 45 to 50 metres out in Italy — and most apps print it anyway.
+* **No satellite view.** Which constellations are overhead and which are in the fix is the
+  screen that explains a poor position, and it is not built.
+* **No true north**, and **no heading from your movement across the ground** for when you are
+  moving faster than walking pace. Both need a position, and nothing here reads one yet.
+
+The app declares the permissions those features will need and uses none of them today.
+
+No account.
+
+This build sends two things to the developer's own server:
+crash reports, and a count of installs and updates. Nothing goes to Google, and no analytics
+company is involved. Both are on by default, are explained on the first launch before anything
+is sent, and can be turned off there or in Settings. The privacy policy has the details.</desc><license>Proprietary</license><categories>Navigation,Science &amp; Education</categories><category>Navigation</category><web>https://fastcompass.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://fastcompass.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>216</marketvercode><antifeatures>Tracking</antifeatures><package><version>2026.12.14</version><versioncode>216</versioncode><apkname>name.gpm.fastcompass_216.apk</apkname><hash type="sha256">aba13ae375e75f4d84332e60a70798fe97c376a80a2b6f839980b48b80b60052</hash><size>2730168</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>289ea2e26b9e30ecfc8bfb98960866f1</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.fastcompass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.12</version><versioncode>196</versioncode><apkname>name.gpm.fastcompass_196.apk</apkname><hash type="sha256">074b61481dd462f90ec34fc6d3687b3714a44f701db244c196d694a0a8f4acde</hash><size>2730168</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>289ea2e26b9e30ecfc8bfb98960866f1</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.fastcompass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.11</version><versioncode>186</versioncode><apkname>name.gpm.fastcompass_186.apk</apkname><hash type="sha256">86085253d8e94670ca739670b247fef247ff9d1772ad559b96aecf6df9458e2c</hash><size>2730168</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>289ea2e26b9e30ecfc8bfb98960866f1</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.fastcompass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.10</version><versioncode>176</versioncode><apkname>name.gpm.fastcompass_176.apk</apkname><hash type="sha256">226c5df4526a00d19689664ed55387c154af6b91c93010fcf64e6844bb70d0cf</hash><size>2711476</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>289ea2e26b9e30ecfc8bfb98960866f1</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.fastcompass.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.flighter"><id>name.gpm.flighter</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>flighter</name><summary>Follow a flight — in progress: no data provider is wired up yet</summary><desc>flighter is being built for the person meeting somebody at arrivals rather than for someone
+watching aviation: the two or three flights you actually care about, and a word the moment one
+changes. **This version has no flight data provider, so it looks up no flights.**
+
+What it does today:
+
+* The shape of the app: add a flight by number and date, keep a small list of them, and see
+  for each one which polling rate it would be on and what that would cost in requests.
+* Says on the screen that no source is configured, rather than showing an invented gate.
+* A way to write in and read the answer.
+
+What it does NOT do yet, and why:
+
+* **No flight status of any kind** — no delay, no gate, no boarding, no landing. Aviation data
+  is bought per request and the provider has not been chosen: the candidates differ by an order
+  of magnitude in price and in European coverage, and a client written against documentation
+  nobody has called is fiction that compiles. It arrives with a key and a saved real response.
+* **No notifications**, for the same reason.
+
+What is already decided and already in the code is the part that is hard to retrofit: four
+times kept apart and never blended — scheduled, estimated, actual, and absent — every fact
+carrying its age, and a polling ladder written against the free tier's request budget rather
+than against a clock, with the rung it is on shown in words.
+
+No account, and no location permission of any kind: an app about somebody else's flight has no
+reason to know where you are.
+
+This build sends two things to the developer's own server:
+crash reports, and a count of installs and updates. Nothing goes to Google, and no analytics
+company is involved. Both are on by default, are explained on the first launch before anything
+is sent, and can be turned off there or in Settings. The privacy policy has the details.</desc><license>Proprietary</license><categories>Time</categories><category>Time</category><web>https://flighter.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://flighter.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>199</marketvercode><antifeatures>Tracking</antifeatures><package><version>2026.12.13</version><versioncode>199</versioncode><apkname>name.gpm.flighter_199.apk</apkname><hash type="sha256">d09cb43b675d89f06a01766caf9fbe36292150ace8eb5f3c8741d2fae1243517</hash><size>2749118</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>146448892ab42b6a2e1e3f9b38cfccb0</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.flighter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.12</version><versioncode>189</versioncode><apkname>name.gpm.flighter_189.apk</apkname><hash type="sha256">73eb51c9be9d4afc9682d48e49281d4e653f28f1b4de8a3ee114ab2003b65bee</hash><size>2749118</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>146448892ab42b6a2e1e3f9b38cfccb0</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.flighter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.11</version><versioncode>179</versioncode><apkname>name.gpm.flighter_179.apk</apkname><hash type="sha256">44ba7294b83624ed70d2f2cc91b4c9ffa6204e28d8cd32172003551fbf6309a8</hash><size>2749086</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>146448892ab42b6a2e1e3f9b38cfccb0</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.flighter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.hellobudget"><id>name.gpm.hellobudget</id><added>2026-12-24</added><lastupdated>2026-12-26</lastupdated><name>hello-budget</name><summary>Write down what you spend and see how much of your budgets is left</summary><desc>hello-budget writes down what you spend and tells you how much of your budgets is left, this
+month, right now. It is the Android app of the Hello Budget bot on Telegram: sign in with
+Telegram and everything you wrote down in the bot is already here, and what you write here is in
+the bot a second later.
+
+An expense is an amount, a category and a date. The amount screen is a calculator; a purchase
+can be spread over months; an expense can be refunded. Budgets are ceilings on categories, monthly,
+quarterly, yearly or one-off, and the summary shows what is left of each. Income, subscriptions
+and instalments, shared accounts with a percentage each, investments with their cost and gain,
+search, charts, CSV export and import, and deleting your data or your account are all in the
+app, in Italian and English.
+
+The data is on the Hello Budget server and is the same as the bot's, the Mini App's and the
+web app's. **This build has no Google libraries in it at all**: no Play Billing, no Firebase,
+so no crash reporting and no usage statistics, gated or otherwise. You can sign in with
+Telegram or with a code sent to your email; an email you linked in the bot opens the bot's
+account.
+
+Hello Budget has a paid tier, Pro: no limits, subscriptions, charts, export and the monthly
+backup. It cannot be bought inside this app: there is no store client here. It is bought in the
+Hello Budget bot on Telegram, and if you already have Pro on your account this app shows it
+and unlocks everything.</desc><license>Proprietary</license><categories>Money</categories><category>Money</category><web>https://hello-budget.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://hello-budget.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>320</marketvercode><package><version>2026.12.17</version><versioncode>320</versioncode><apkname>name.gpm.hellobudget_320.apk</apkname><hash type="sha256">1ba3e696d6afb36804b8cd9edf26e99bf1230914c2e16e3b9e772fde6f753c01</hash><size>3385911</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>cc8603b469aa95db7273d3b8ecff64a6</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.hellobudget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.16</version><versioncode>310</versioncode><apkname>name.gpm.hellobudget_310.apk</apkname><hash type="sha256">dbee4efa222f230f6592652c6b76438a36c2c01cfa3dcd4b8ad680286b658920</hash><size>3385911</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>cc8603b469aa95db7273d3b8ecff64a6</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.hellobudget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.15</version><versioncode>300</versioncode><apkname>name.gpm.hellobudget_300.apk</apkname><hash type="sha256">98007f3445149be161534d0634398186d01b4b5c39ee335a39b00398917e598f</hash><size>3385907</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>cc8603b469aa95db7273d3b8ecff64a6</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.hellobudget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.11</version><versioncode>270</versioncode><apkname>name.gpm.hellobudget_270.apk</apkname><hash type="sha256">cbc0c47c85f2bbed4591aaad14132ebd0592bbd66c0595c8ad46691c32a83578</hash><size>3344503</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-24</added><sig>cc8603b469aa95db7273d3b8ecff64a6</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.hellobudget.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.hellopantry"><id>name.gpm.hellopantry</id><added>2026-12-16</added><lastupdated>2026-12-26</lastupdated><name>hello-pantry</name><summary>What's in your pantry, fridge and freezer, with expiry dates under control</summary><desc>hello-pantry keeps track of what you have at home (the cupboard, the fridge, the freezer) and
+shows you what is about to expire before it does. It is the Android app of Hello Pantry: sign in
+with the account you already use in the Telegram bot or in the web app, and your homes and
+everything in them are already there.
+
+* Your home, place by place. Every product sits in a place (fridge, freezer, cupboard, whatever
+  you call them), with how much of it you have and when it expires.
+* Scan to add. Point the camera at a barcode: if the product is already in your home you add
+  another one; if Hello Pantry's shared catalog or Open Food Facts knows it, the name is filled
+  in for you to check. No barcode? Add it by name. Scanning runs on the device, with ZXing.
+* Quick add. Your recent products are one tap away, with where, how many and the expiry of the
+  last time already proposed; or write it the way you would say it, like &quot;2 milk 1l 12/11&quot;, and
+  the number of packages, the size and the expiry are filled in for you to check.
+* Photos. Take a photo of a package or pick one from the gallery; it is shrunk on the phone
+  before it is sent.
+* The shared catalog. A product nobody knew can go into Hello Pantry's shared catalog with its
+  photo; you can report a wrong or offensive entry and correct the ones you added. You can also
+  send a new product to Open Food Facts, a choice you make every time, and see what became of it
+  in Contributions.
+* Eaten or thrown away. Mark what you used, a whole pack or just part of it, and whether it was
+  eaten or wasted. Changed your mind? Undo it.
+* Expiring soon. One list of what expires next, soonest first.
+* Expiry alerts on the phone. A notification before your products expire, one per home, at the
+  hour you set for it. The phone works it out by itself every hour, with no Google services and
+  no connection needed. If you also use the Hello Pantry bot, you choose where alerts arrive: on
+  the phone or on Telegram.
+* Shopping list. What runs low goes on the list; tick it off once you have bought it.
+* Statistics. How much you eat and how much you throw away, by month, year or since the start:
+  the share that goes in the bin, what expired at home, the last six months, and by person.
+* People and news. Invite the people you live with by their Telegram username, give each a role
+  (owner, editor or viewer), and choose when the Telegram bot tells you what the others do, and about whom.
+* Your data. The owner of a home can export it as a file; anyone can delete all their data from
+  the app.
+* Signing in, and your account. With a code sent to your email, or with a code from the Hello
+  Pantry bot on Telegram. One account for the bot, the web app and this app. In Settings,
+  Account, you can link Telegram with a code from the bot and add or change your sign-in email;
+  when the other account already exists the app tells you what happens, and two accounts that
+  both have data are never merged. A short welcome tour comes once, after your first sign-in.
+
+Free and Pro: free is one home with one place and a limited number of products, with scanning,
+expiry dates and the shopping list. Pro belongs to your account, so it holds in the bot, in the
+web app and here: no limits on homes, places and products. The app does not sell it and has no
+payment of any kind; in this build, Pro is turned on from the Telegram bot.
+
+This build contains no Google Play services and no Firebase: nothing in it reports anything on
+its own. The app talks to Hello Pantry's own server (your account and your pantry) and to Open
+Food Facts for product names.
+
+Product names and photos come in part from Open Food Facts, available under the Open Database
+License.</desc><license>Proprietary</license><categories>Sports &amp; Health</categories><category>Sports &amp; Health</category><web>https://hello-pantry.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://hello-pantry.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>220</marketvercode><package><version>2026.12.12</version><versioncode>220</versioncode><apkname>name.gpm.hellopantry_220.apk</apkname><hash type="sha256">4afd1147e0333b840b195094bbb2bf63d45bc24c3995b5a723dc94e39828bbe6</hash><size>27852420</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>dc3a396e6382c715a69c3dc86dbfb065</sig><permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.hellopantry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode></package><package><version>2026.12.11</version><versioncode>210</versioncode><apkname>name.gpm.hellopantry_210.apk</apkname><hash type="sha256">1426108cefe3c9b99929ba32239d24d626c01892595474a7b3f4a879ed3d7952</hash><size>27852420</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>dc3a396e6382c715a69c3dc86dbfb065</sig><permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.hellopantry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode></package><package><version>2026.12.7</version><versioncode>170</versioncode><apkname>name.gpm.hellopantry_170.apk</apkname><hash type="sha256">8c12bd2d6ffc5bbb62bda79e65d27d7d355c368dae66d17651780c6d8954b43a</hash><size>27828056</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-23</added><sig>dc3a396e6382c715a69c3dc86dbfb065</sig><permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.hellopantry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86_64</nativecode></package><package><version>2026.12.6</version><versioncode>160</versioncode><apkname>name.gpm.hellopantry_160.apk</apkname><hash type="sha256">7d499bfb53aa85474cb0c5dfaa46f45dc4627ad39acefdc7f3b769884569fb8d</hash><size>4767769</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-16</added><sig>dc3a396e6382c715a69c3dc86dbfb065</sig><permissions>ACCESS_NETWORK_STATE,CAMERA,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.hellopantry.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.movier"><id>name.gpm.movier</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>movier</name><summary>What is in Italian cinemas, and a watchlist that tracks undated films</summary><desc>movier is being built towards one question: what is on at the cinema near you tonight, and is
+any of it in the original language. This early version answers the half of that question which
+can be answered honestly today.
+
+What it does:
+
+* What is on release in Italy right now, with posters, synopses and the original title beside
+  the Italian one — because the original title is the name a versione originale listing uses.
+* A screen per film: synopsis, runtime, original language, and the Italian cinema release date
+  rather than the international one.
+* Search any film by title, in Italian or in the original.
+* A watchlist, kept on the device, grouped into what is in cinemas now, what is announced, and
+  what has no date yet. That last group is the one no listings site keeps.
+
+What it does NOT do yet, and why:
+
+* **There are no showtimes.** No cinemas, no times, no original-language filter. Those need a
+  listings source, and there is no free, public, legal API for Italian cinema listings — every
+  one that exists is commercial and quote-based. Rather than scrape a portal or ship a screen
+  that guesses, the app says so on its first screen and leaves those tabs empty.
+
+So this version is useful if you follow films and want to know what has opened here; it is not
+yet the app that finds you a VO screening on a Tuesday. That is the next thing, and it depends
+on a licence rather than on code.
+
+No account, no personalised feed, no trailers, and no notification that was not asked for by
+name. Film data and posters come from The Movie Database (TMDB), credited in the app under
+Info; this product uses the TMDB API but is not endorsed or certified by TMDB.</desc><license>Proprietary</license><categories>Multimedia</categories><category>Multimedia</category><web>https://movier.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://movier.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>208</marketvercode><antifeatures>NonFreeNet,Tracking</antifeatures><package><version>2026.12.14</version><versioncode>208</versioncode><apkname>name.gpm.movier_208.apk</apkname><hash type="sha256">60c955a0e9fd61bbcf8c83769fd64ce21558c891aeb3bb1211b1437d79f19e02</hash><size>2701823</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>b6db9bd452d19e80551731f56469eec2</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.movier.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.13</version><versioncode>198</versioncode><apkname>name.gpm.movier_198.apk</apkname><hash type="sha256">9f70b5628de08c8a5e83c18d99c76cdf0f7499389c81cebe4099d2df8b39b427</hash><size>2701823</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>b6db9bd452d19e80551731f56469eec2</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.movier.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.12</version><versioncode>188</versioncode><apkname>name.gpm.movier_188.apk</apkname><hash type="sha256">e0b7086dc8d8c2eb2586cf6d1914b5c1506d170b0c14704bafe139e4bd325b22</hash><size>2701823</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>b6db9bd452d19e80551731f56469eec2</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,name.gpm.movier.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.ondalet"><id>name.gpm.ondalet</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>ondalet</name><summary>Search your indexers and play from your debrid service</summary><desc>ondalet searches the engines and torrent sites you set up and plays the result through your
+debrid service or straight from your Usenet provider.
+
+It comes with no content, no debrid account, no Usenet provider and no indexer: you bring
+your own.
+
+What it does:
+
+* **Search.** Your Newznab, Torznab and Prowlarr engines, and six public torrent sites that
+  start switched off. Filters, categories and sorting, saved searches in a tab of their own
+  that show what is new since the last run, recent searches and preview images.
+* **Debrid service.** Sign in with a code or a key. Results it already has carry a Cached badge;
+  add a result to it from its page.
+* **Library.** What is in your debrid service with its progress, the files of each item by season,
+  and Remove.
+* **Usenet.** Play an NZB result straight from your provider in a few seconds, without
+  downloading it first, uncompressed RAR and 7z archives included; a second provider can
+  fill in the articles the first one lacks.
+* **Play.** Video in landscape with picture in picture, audio and subtitle tracks, speed,
+  resume, Continue watching and the next episode; audio keeps playing in the background. Or
+  in another player you choose.
+* **Save offline.** Any result, a debrid file or every video of a Library item, in the
+  background and on Wi-Fi only unless you say otherwise. A release your debrid service does not have ready
+  is added to it and saved when it is, while ondalet is open.
+* **Links from other apps.** A magnet, an NZB or a .torrent file opens in ondalet.
+* **Backup and restore** of your settings, encrypted with a passphrase or plain, and a lock
+  with a PIN or a fingerprint.
+
+Not there yet: compressed or password-protected archives straight from Usenet, your debrid service's own
+search, and a Cached badge on NZB results.
+
+Free, with no advertising. No analytics and no account of its own.</desc><license>Proprietary</license><categories>Multimedia,Internet</categories><category>Multimedia</category><web>https://ondalet.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://ondalet.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>350</marketvercode><package><version>2026.12.18</version><versioncode>350</versioncode><apkname>name.gpm.ondalet_350.apk</apkname><hash type="sha256">3f2e4f412e9bc65af2b7d3d7dde67cd5230b460f6c4a6654fe3523b9fa79f689</hash><size>5729351</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>230a1b1c39d602f8966f019983163c65</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,RUN_USER_INITIATED_JOBS,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,name.gpm.ondalet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.15</version><versioncode>320</versioncode><apkname>name.gpm.ondalet_320.apk</apkname><hash type="sha256">e3e6af14e97d59f628eedbeae4b793e07f6f0bc5a50446b456f37085cb653926</hash><size>5729355</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>230a1b1c39d602f8966f019983163c65</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,RUN_USER_INITIATED_JOBS,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,name.gpm.ondalet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.14</version><versioncode>310</versioncode><apkname>name.gpm.ondalet_310.apk</apkname><hash type="sha256">77f3e7cc1c77451f23358af5eb900512c5f9f007786839141006437e65527966</hash><size>5711363</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>230a1b1c39d602f8966f019983163c65</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,RUN_USER_INITIATED_JOBS,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,name.gpm.ondalet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.roadlet"><id>name.gpm.roadlet</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>roadlet</name><summary>A launcher for car head units with community themes and wallpapers</summary><desc>roadlet is a home screen for Android car head units and car tablets, built to be read at a
+glance and used with one hand while parked.
+
+What it does:
+
+* **Community themes.** Change the whole look of the home screen with a theme written by
+  someone else, or write your own.
+* **Wallpapers.** Photos, or animated wallpapers. On mobile data the photos you already have
+  keep rotating, so the wallpaper does not spend your data.
+* **Colours from the wallpaper.** The accent colours follow the picture on screen and change
+  with it.
+* **Now playing.** What is playing in any app, with large controls; when nothing plays, one
+  tap starts the last player again.
+* **Navigation.** Your saved places, one tap away, in the navigation app you choose.
+* **Dock.** Your favourite apps, large, at the bottom or along the side of the screen.
+* **Live map.** A map that follows the car, from OpenFreeMap, in the home screen or as a
+  theme.
+* **Day and night.** Light by day and dark at night, from the head unit, the sunset or your
+  choice.
+* **Weather.** The forecast for the city you pick, from Open-Meteo.
+* **Network status.** Wi-Fi, mobile data or none, at a glance.
+* **Modules.** Other apps can add widgets to the home screen. Every module is off until you
+  turn it on.
+
+Free, with no advertising. A weekly reminder asks if you would like to make a donation; it
+can be silenced.</desc><license>Proprietary</license><categories>System,Theming,Navigation</categories><category>System</category><web>https://roadlet.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://roadlet.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>91</marketvercode><package><version>2026.12.7</version><versioncode>91</versioncode><apkname>name.gpm.roadlet_91.apk</apkname><hash type="sha256">2418c6eda2acfbe6217ae96cfce2309f6d4a73b89fc1705fa2cb940048573718</hash><size>14371537</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>ee63d37a3964b44da238be511b4d21bc</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,BLUETOOTH,BLUETOOTH_CONNECT,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,REQUEST_OBSERVE_COMPANION_DEVICE_PRESENCE,WAKE_LOCK,name.gpm.roadlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,name.gpm.roadlet.permission.BIND_MODULE</permissions><uses-permission maxSdkVersion="30" name="android.permission.BLUETOOTH"/><nativecode>arm64-v8a</nativecode></package><package><version>2026.12.7</version><versioncode>90</versioncode><apkname>name.gpm.roadlet_90.apk</apkname><hash type="sha256">8b7cdc07b7e4e2b4c6032b7da338457d0e719ce0c137d603720770960fac6fd7</hash><size>11384079</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>ee63d37a3964b44da238be511b4d21bc</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,BLUETOOTH,BLUETOOTH_CONNECT,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,REQUEST_OBSERVE_COMPANION_DEVICE_PRESENCE,WAKE_LOCK,name.gpm.roadlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,name.gpm.roadlet.permission.BIND_MODULE</permissions><uses-permission maxSdkVersion="30" name="android.permission.BLUETOOTH"/><nativecode>armeabi-v7a</nativecode></package><package><version>2026.12.6</version><versioncode>81</versioncode><apkname>name.gpm.roadlet_81.apk</apkname><hash type="sha256">aad938ea9a3318e0018a172ff99cef3544f295b91e89b8173fb9975aeb8a3bb9</hash><size>14371537</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>ee63d37a3964b44da238be511b4d21bc</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,BLUETOOTH,BLUETOOTH_CONNECT,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,REQUEST_OBSERVE_COMPANION_DEVICE_PRESENCE,WAKE_LOCK,name.gpm.roadlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,name.gpm.roadlet.permission.BIND_MODULE</permissions><uses-permission maxSdkVersion="30" name="android.permission.BLUETOOTH"/><nativecode>arm64-v8a</nativecode></package></application><application id="name.gpm.sofalet"><id>name.gpm.sofalet</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>sofalet</name><summary>A launcher for Android TV with community themes and wallpapers</summary><desc>sofalet is a home screen for Android TV and Google TV, built to be looked at from the sofa.
+
+What it does:
+
+* **Community themes.** Change the whole look of the home screen with a theme written by
+  someone else, or write your own.
+* **Wallpapers.** Photos, or animated wallpapers that stay smooth on a television's weak GPU.
+* **Colours from the wallpaper.** The accent colours follow the picture on screen and change
+  with it.
+* **Network status.** Wi-Fi or Ethernet, at a glance. No network name is read and no
+  location permission is asked.
+* **Weather.** The forecast for the city you pick, from Open-Meteo.
+* **Now playing.** What is playing in your apps, with its progress.
+* **Continue watching.** An optional row built from the Watch Next rows of your other apps.
+* **Modules.** Other apps can add widgets and rows to the home screen. Every module is off
+  until you turn it on.
+
+Google TV does not let you choose another home screen, so sofalet offers an accessibility
+service that brings it to the front when you press Home. It is never turned on for you: you
+do it in the system's accessibility settings, after a screen that says exactly what it reads.
+
+Free, with no advertising. A weekly reminder asks if you would like to make a donation; it
+can be silenced.</desc><license>Proprietary</license><categories>System,Theming</categories><category>System</category><web>https://sofalet.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://sofalet.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>182</marketvercode><package><version>2026.12.8</version><versioncode>182</versioncode><apkname>name.gpm.sofalet_182.apk</apkname><hash type="sha256">df781c9afadc47d8aa0887379d07211e8bd99af08a4ced6b120857c4bf0f5e42</hash><size>2504464</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>5f7e3ae4647559c4198a26bf80419611</sig><permissions>ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,INTERNET,PACKAGE_USAGE_STATS,POST_NOTIFICATIONS,READ_TV_LISTINGS,REQUEST_DELETE_PACKAGES,name.gpm.sofalet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,name.gpm.sofalet.permission.BIND_MODULE</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode><features>android.software.leanback</features></package><package><version>2026.12.7</version><versioncode>172</versioncode><apkname>name.gpm.sofalet_172.apk</apkname><hash type="sha256">e526b95590997e3538972455713580ba5041034919d5ea44fad9e2299fa4f014</hash><size>2504464</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>5f7e3ae4647559c4198a26bf80419611</sig><permissions>ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,INTERNET,PACKAGE_USAGE_STATS,POST_NOTIFICATIONS,READ_TV_LISTINGS,REQUEST_DELETE_PACKAGES,name.gpm.sofalet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,name.gpm.sofalet.permission.BIND_MODULE</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode><features>android.software.leanback</features></package><package><version>2026.12.5</version><versioncode>152</versioncode><apkname>name.gpm.sofalet_152.apk</apkname><hash type="sha256">9f6bfececdd2145be48f27934bd7b8aa01fd7221cad2a879f19d0d3feab357dc</hash><size>2500140</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>5f7e3ae4647559c4198a26bf80419611</sig><permissions>ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,INTERNET,PACKAGE_USAGE_STATS,POST_NOTIFICATIONS,READ_TV_LISTINGS,REQUEST_DELETE_PACKAGES,name.gpm.sofalet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION,name.gpm.sofalet.permission.BIND_MODULE</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode><features>android.software.leanback</features></package></application><application id="name.gpm.starsonic"><id>name.gpm.starsonic</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>starsonic</name><summary>Your own music server, on your phone</summary><desc>StarSonic plays the music you already host yourself. Point it at your Subsonic,
+Navidrome or Airsonic server and it copies the catalogue onto the phone, so browsing
+your library does not wait on the network — and neither does the train tunnel.
+
+The library is a real database on the device rather than a view of the server: artists,
+albums, tracks and playlists are synced in the background, through Android's own
+account and sync system, so it appears under Settings → Accounts and obeys the phone's
+sync and battery rules instead of inventing a scheduler.
+
+More than one server can be configured at once. They coexist rather than being profiles
+you switch between: every album knows which server it came from.
+
+Playback is a normal Android media session, so the lock screen, the notification,
+Bluetooth buttons and anything that browses media on the phone all work. It can also
+cast to a Chromecast, including music already cached on the device.
+
+No account of the author's and no server of the author's: every byte comes from a
+machine you run.
+
+THIS IS A BETA. It works, but the server it talks to is the Subsonic API — Navidrome,
+Airsonic and Subsonic itself — and nothing else. Install it if you want to try it, not
+to rely on it.</desc><license>Proprietary</license><categories>Multimedia,Internet</categories><category>Multimedia</category><web>https://starsonic.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://starsonic.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>157</marketvercode><package><version>2026.12.10</version><versioncode>157</versioncode><apkname>name.gpm.starsonic_157.apk</apkname><hash type="sha256">147600424ea5f80ea5bb10da5903ca3ba76154cf4e1b7eb6caf3352fe6c4d253</hash><size>5502611</size><sdkver>23</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>f6a3bc7717fc1f77b1484ff7afe88504</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,GET_ACCOUNTS,INTERNET,POST_NOTIFICATIONS,READ_SYNC_SETTINGS,READ_SYNC_STATS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,WRITE_SYNC_SETTINGS,name.gpm.starsonic.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.9</version><versioncode>147</versioncode><apkname>name.gpm.starsonic_147.apk</apkname><hash type="sha256">315751f77098a9ad949d1711922d1d5f56b8121374cd317c6a021bdd9c67bc8f</hash><size>5502491</size><sdkver>23</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>f6a3bc7717fc1f77b1484ff7afe88504</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,GET_ACCOUNTS,INTERNET,POST_NOTIFICATIONS,READ_SYNC_SETTINGS,READ_SYNC_STATS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,WRITE_SYNC_SETTINGS,name.gpm.starsonic.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.8</version><versioncode>137</versioncode><apkname>name.gpm.starsonic_137.apk</apkname><hash type="sha256">38eaf50b7ece0a0c146e25c3aa29246df683b9bcc63fa6d1ea1708f43c5466c0</hash><size>5502505</size><sdkver>23</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>f6a3bc7717fc1f77b1484ff7afe88504</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,GET_ACCOUNTS,INTERNET,POST_NOTIFICATIONS,READ_SYNC_SETTINGS,READ_SYNC_STATS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,WRITE_SYNC_SETTINGS,name.gpm.starsonic.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.7</version><versioncode>127</versioncode><apkname>name.gpm.starsonic_127.apk</apkname><hash type="sha256">3b0761599fcc1ad493dcc6872787217649ba595fbd4c66b7cbbaae8049128bf2</hash><size>5502491</size><sdkver>23</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>f6a3bc7717fc1f77b1484ff7afe88504</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,GET_ACCOUNTS,INTERNET,POST_NOTIFICATIONS,READ_SYNC_SETTINGS,READ_SYNC_STATS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,WRITE_SYNC_SETTINGS,name.gpm.starsonic.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.statlet"><id>name.gpm.statlet</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>statlet</name><summary>Live icons in the status bar, without root</summary><desc>statlet draws live values in the Android status bar — weather and temperature,
+network speed, data used, GPS speed, phone temperature, battery, RAM and free
+storage — on a device that has never been rooted.
+
+It works by the one route the platform leaves open: every notification contributes
+its small icon to the status bar, so each widget is an ongoing, silent notification
+whose icon is a bitmap the app draws itself. One notification channel per icon, so
+any single icon can be muted or hidden from the system settings.
+
+On Android 16 and later the system bundles an app's notifications and shows one
+icon for the bundle; there statlet switches to a single icon that takes turns
+through the values you enabled, with all of them listed in the expanded
+notification.
+
+This build contains no Google Play Billing and no Firebase.
+This build sends two things to the developer's own server:
+crash reports, and a count of installs and updates. Nothing goes to Google, and no analytics
+company is involved. Both are on by default, are explained on the first launch before anything
+is sent, and can be turned off there or in Settings. The privacy policy has the details.
+Apart from those two, what leaves the device leaves because you sent it — a bug
+report, or a name for the list of the people who support the app.
+
+The Pro features are all unlocked; if statlet is useful to you, the donation links in it are what
+keeps it maintained.</desc><license>Proprietary</license><categories>System,Theming</categories><category>System</category><web>https://statlet.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://statlet.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>679</marketvercode><antifeatures>Tracking</antifeatures><package><version>2026.12.13</version><versioncode>679</versioncode><apkname>name.gpm.statlet_679.apk</apkname><hash type="sha256">6e0bfd97990246211cbae5c1937048e9dee04a37d86a113e8d49e208474243cd</hash><size>3160830</size><sdkver>23</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>3875927909bd5a1931b9fbc79a98dae2</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_LOCATION,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,PACKAGE_USAGE_STATS,POST_NOTIFICATIONS,POST_PROMOTED_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SYSTEM_ALERT_WINDOW,WAKE_LOCK,name.gpm.statlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.12</version><versioncode>669</versioncode><apkname>name.gpm.statlet_669.apk</apkname><hash type="sha256">01bccd96b54c05e4a16b1d98906eb23675c8bb784e704ab5b155f6554a873f0e</hash><size>3160821</size><sdkver>23</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>3875927909bd5a1931b9fbc79a98dae2</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_LOCATION,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,PACKAGE_USAGE_STATS,POST_NOTIFICATIONS,POST_PROMOTED_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SYSTEM_ALERT_WINDOW,WAKE_LOCK,name.gpm.statlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.11</version><versioncode>659</versioncode><apkname>name.gpm.statlet_659.apk</apkname><hash type="sha256">bc32cf1615de6dae317a5baab941636475dc3f49432e02a830961e5f8f00329e</hash><size>3160818</size><sdkver>23</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>3875927909bd5a1931b9fbc79a98dae2</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_LOCATION,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,PACKAGE_USAGE_STATS,POST_NOTIFICATIONS,POST_PROMOTED_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SYSTEM_ALERT_WINDOW,WAKE_LOCK,name.gpm.statlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.synclet"><id>name.gpm.synclet</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>synclet</name><summary>Syncs a phone folder with your NAS or your cloud</summary><desc>synclet keeps a folder on the phone and a folder on a remote in step — on a schedule
+you set, over whichever protocol that remote speaks.
+
+This is an early release. It does SFTP and WebDAV, one way at a time, upload or
+download, with the local end granted through the system folder picker so no storage
+permission is involved.
+
+What it does differently: a remote is not one address. The same NAS is one address on
+the home Wi-Fi and another from outside, so synclet holds a list of addresses per
+remote and picks the first that answers — a plain reachability probe that needs no
+permission at all, rather than reading the Wi-Fi name, which on Android costs a
+location permission. When no address answers, the run is postponed rather than failed:
+a NAS that is not reachable from a café has not gone wrong.
+
+It is also honest about scheduling. Android's floor for periodic work is 15 minutes
+and Doze can stretch it to hours; the app says so where the interval is chosen instead
+of promising a cadence the platform will not deliver.
+
+Nothing is ever deleted, on either side, in this version — mirroring arrives with the
+safeguards it needs and not one release earlier. Files modified in the last 30 seconds
+are skipped, since they may still be being written, and uploads are written under a
+temporary name and renamed on success, so a half-written file never appears under its
+final name. An SSH host key is pinned the first time it is seen, and a change stops the
+run rather than being accepted silently.
+
+No account, no server of the author's: every byte goes from the phone to a remote you
+configured.</desc><license>Proprietary</license><categories>System,Internet</categories><category>System</category><web>https://synclet.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://synclet.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>309</marketvercode><package><version>2026.12.16</version><versioncode>309</versioncode><apkname>name.gpm.synclet_309.apk</apkname><hash type="sha256">e7db58afa38d6611a4367cfcf98d0ba36b7f311ab197f53892f8c6d8fc91a63a</hash><size>7715519</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>bef943ed3d78e87cef3de7b282ee4f1e</sig><permissions>ACCESS_BACKGROUND_LOCATION,ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,INTERNET,MANAGE_EXTERNAL_STORAGE,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,name.gpm.synclet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.15</version><versioncode>299</versioncode><apkname>name.gpm.synclet_299.apk</apkname><hash type="sha256">6228985c09a7020fc2a3f3b12536c6480af16ea0786a17847971aaf19cde56b5</hash><size>7715519</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>bef943ed3d78e87cef3de7b282ee4f1e</sig><permissions>ACCESS_BACKGROUND_LOCATION,ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,INTERNET,MANAGE_EXTERNAL_STORAGE,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,name.gpm.synclet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.14</version><versioncode>289</versioncode><apkname>name.gpm.synclet_289.apk</apkname><hash type="sha256">72ce22654db90dec2b5930a212a50bc480fe50b35c5c5c943dc98b21c94f7337</hash><size>7715471</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>bef943ed3d78e87cef3de7b282ee4f1e</sig><permissions>ACCESS_BACKGROUND_LOCATION,ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,INTERNET,MANAGE_EXTERNAL_STORAGE,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,name.gpm.synclet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.13</version><versioncode>279</versioncode><apkname>name.gpm.synclet_279.apk</apkname><hash type="sha256">ad60c186a04ab9c97706be3415381e060bd2334ae9c9efa15fa0400d4d016166</hash><size>7715367</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>bef943ed3d78e87cef3de7b282ee4f1e</sig><permissions>ACCESS_BACKGROUND_LOCATION,ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,INTERNET,MANAGE_EXTERNAL_STORAGE,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,USE_BIOMETRIC,USE_FINGERPRINT,WAKE_LOCK,name.gpm.synclet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.tourlet"><id>name.gpm.tourlet</id><added>2026-12-25</added><lastupdated>2026-12-26</lastupdated><name>tourlet</name><summary>Trips across cities: stops, legs and days, each in its own time zone</summary><desc>tourlet keeps a trip that crosses cities in one place: the stops, the flights, trains, buses
+and ferries between them, and what happens on each day, every time shown in the time zone of
+the place it happens in.
+
+A trip is a sequence of stops joined by legs. The Days tab lays it out three ways: a timeline,
+grouped by the place you sleep, or one compact line per thing. Mark the stop where you spend
+the nights; a trip has a departure city and a return city, each with its own time zone, so the
+outbound flight and the way home are timed right. Now shows what comes next, and how long until
+it.
+
+Keep lists of places you might go to, with an icon each, and put one on a day when you decide.
+Plan alternative itineraries and compare them side by side. Track the planned budget against
+what you actually spend, set reminders before a departure, a check-in or an activity, get an
+evening summary of tomorrow, and keep four home-screen widgets. Export a trip as a calendar, a
+PDF, a spreadsheet or a KML file for Google My Maps, and import a My Maps file as lists of
+places.
+
+The map of the trip and place search use OpenStreetMap data, with search by Photon.
+
+Sign in with an address and a mailed code to accept an invitation to somebody else's trip,
+which is free. Syncing your own trips, inviting people, the public link, live sharing, forwarding
+booking mails, flight watching, suggestions, forecasts and real routes run on tourlet's server
+and need a subscription or a licence, which a donation does not give. Picking a trip's cover
+from Unsplash is free once signed in.
+
+**This build has no Google libraries in it**: no Play Billing, no Firebase, no Google Maps and
+no push notifications.
+
+This build sends two things to the developer's own server:
+crash reports, and a count of installs and updates. Nothing goes to Google, and no analytics
+company is involved. Both are on by default, are explained on the first launch before anything
+is sent, and can be turned off there or in Settings. The privacy policy has the details.
+
+Everything that runs on the phone is open; what is asked for in return is a donation, once a week, on a notification
+channel that can be silenced in two taps.
+
+Android 8 and later.</desc><license>Proprietary</license><categories>Navigation</categories><category>Navigation</category><web>https://tourlet.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://tourlet.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>436</marketvercode><antifeatures>NonFreeNet,Tracking</antifeatures><package><version>2026.12.18</version><versioncode>436</versioncode><apkname>name.gpm.tourlet_436.apk</apkname><hash type="sha256">92674af337a7a5dfbe59c5b19bab65b07bbc05f9a8070cf415150eba532f2532</hash><size>27369181</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>1c7516414cc825e13f29e9b69cf2b851</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_MEDIA_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_LOCATION,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,WAKE_LOCK,name.gpm.tourlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a</nativecode></package><package><version>2026.12.15</version><versioncode>406</versioncode><apkname>name.gpm.tourlet_406.apk</apkname><hash type="sha256">784e3bf2a5a1439e6ea59a5835cd9d40f9b3257215ce1a5f8714aad14a10a79f</hash><size>27291907</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>1c7516414cc825e13f29e9b69cf2b851</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_MEDIA_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_LOCATION,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,WAKE_LOCK,name.gpm.tourlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a</nativecode></package><package><version>2026.12.14</version><versioncode>396</versioncode><apkname>name.gpm.tourlet_396.apk</apkname><hash type="sha256">4996d4dd5743a2687ab0fa63c2e63d2a6caaaf41b0d5e8b086f3112d41950f1e</hash><size>27169435</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>1c7516414cc825e13f29e9b69cf2b851</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_MEDIA_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_LOCATION,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,WAKE_LOCK,name.gpm.tourlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a</nativecode></package><package><version>2026.12.13</version><versioncode>386</versioncode><apkname>name.gpm.tourlet_386.apk</apkname><hash type="sha256">216e7714c6591594998b1cad77ec946c3bbdebec29b078325ce567d26fa99b95</hash><size>27169439</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-25</added><sig>1c7516414cc825e13f29e9b69cf2b851</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_MEDIA_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_LOCATION,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,WAKE_LOCK,name.gpm.tourlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a</nativecode></package></application><application id="name.gpm.wearlet"><id>name.gpm.wearlet</id><added>2026-12-25</added><lastupdated>2026-12-26</lastupdated><name>wearlet</name><summary>An app store that runs on your Wear OS watch and reads F-Droid repositories</summary><desc>wearlet is an open-source app store that runs on a Wear OS smartwatch. It reads F-Droid
+repositories, lists the apps in them that run on a watch, and installs and updates those apps. It
+runs on the watch itself, with no Play Store.
+
+What it does:
+
+* **Reads F-Droid repositories.** Index v2, with the signed entry.jar checked against the
+  repository's fingerprint. A repository without a valid fingerprint is never added. F-Droid
+  and gpm-apps (this repository) are preset; others are added by typing an address on the
+  watch, or by opening an fdroidrepos:// link from a computer.
+* **Lists watch apps only.** It keeps the apps that declare the watch feature and fit the watch's
+  Android version and CPU. Each app shows its installed and available version.
+* **Installs and updates.** Through the system package installer, after checking each file's
+  SHA-256. A new install always asks you to confirm. Apps wearlet installed update without a
+  prompt on Android 12 or later; for the others it sends one notification.
+* **Checks every 12 hours.** On Wi-Fi only by default. You can choose 6, 12 or 24 hours.
+* **Refuses a different signer.** An update signed with another key is not installed.
+
+What you need: a watch with Wear OS 3 or later (Android 11), tested on a Pixel Watch 5. Wear OS
+has no &quot;Install unknown apps&quot; screen, so the permission to install is given once over adb: the
+wearlet companion, a phone app in this repository, does it from the phone, or a computer runs
+adb shell appops set name.gpm.wearlet REQUEST_INSTALL_PACKAGES allow. Until then wearlet can
+browse but not install. From the companion you can also choose apps on the phone and send the
+install to the watch. The steps are at https://wearlet.gpm-apps.com/setup/.
+
+wearlet does not review the apps in the repositories it reads: add only repositories you trust.
+It is in English and Italian. It is independent and not affiliated with Google or with the F-Droid
+project.
+
+No account, no analytics, no advertising, no crash reporting. It contacts only the repositories
+you have switched on. Free software under the GPL-3.0-or-later.</desc><license>GPL-3.0-or-later</license><categories>System</categories><category>System</category><web>https://wearlet.gpm-apps.com</web><source>https://gitlab.com/wearlet/wearlet</source><tracker>https://gitlab.com/wearlet/wearlet/-/issues</tracker><changelog>https://wearlet.gpm-apps.com/changelog/</changelog><author>Gabriele Proietti Mattia</author><marketversion></marketversion><marketvercode>18</marketvercode><package><version>2026.12.11</version><versioncode>18</versioncode><apkname>name.gpm.wearlet_18.apk</apkname><hash type="sha256">ed76c1f1c1114abf10877e5bb1ad22dc8c70b5cb78adc19be159dd0c6245afe2</hash><size>4696939</size><sdkver>30</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>8a7bdfa78df849795cdcc969913d6cfd</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,INTERNET,POST_NOTIFICATIONS,QUERY_ALL_PACKAGES,RECEIVE_BOOT_COMPLETED,REQUEST_DELETE_PACKAGES,REQUEST_INSTALL_PACKAGES,UPDATE_PACKAGES_WITHOUT_USER_ACTION,WAKE_LOCK,name.gpm.wearlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode><features>android.hardware.type.watch</features></package><package><version>2026.12.10</version><versioncode>17</versioncode><apkname>name.gpm.wearlet_17.apk</apkname><hash type="sha256">cbec8a552c6c665358965a712dcaeb09d805b95f031c80dd4cb9b77178040953</hash><size>4042250</size><sdkver>30</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>8a7bdfa78df849795cdcc969913d6cfd</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,QUERY_ALL_PACKAGES,RECEIVE_BOOT_COMPLETED,REQUEST_DELETE_PACKAGES,REQUEST_INSTALL_PACKAGES,UPDATE_PACKAGES_WITHOUT_USER_ACTION,WAKE_LOCK,name.gpm.wearlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode><features>android.hardware.type.watch</features></package><package><version>2026.12.8</version><versioncode>15</versioncode><apkname>name.gpm.wearlet_15.apk</apkname><hash type="sha256">71abfbcb951b44f34c94ac6d33bd28524a7fe15498ab70f05c075a5b6cc92c3d</hash><size>3975844</size><sdkver>30</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-25</added><sig>8a7bdfa78df849795cdcc969913d6cfd</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,INTERNET,POST_NOTIFICATIONS,QUERY_ALL_PACKAGES,RECEIVE_BOOT_COMPLETED,REQUEST_DELETE_PACKAGES,REQUEST_INSTALL_PACKAGES,UPDATE_PACKAGES_WITHOUT_USER_ACTION,WAKE_LOCK,name.gpm.wearlet.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode><features>android.hardware.type.watch</features></package></application><application id="name.gpm.wearlet.companion"><id>name.gpm.wearlet.companion</id><added>2026-12-25</added><lastupdated>2026-12-26</lastupdated><name>wearlet companion</name><summary>Sets up wearlet on your Wear OS watch from the phone, no computer needed</summary><desc>The wearlet companion is the phone app of wearlet, the open app store for Wear OS watches. It does
+the one step wearlet cannot do by itself, without a computer, and then lets you choose watch apps
+on the phone's larger screen.
+
+What it does:
+
+* **Sets up wearlet on the watch.** It pairs with the watch through Wireless debugging, as a
+  computer would, downloads wearlet from the gpm-apps repository with the index signature and the
+  file's SHA-256 checked, installs it, and gives it the permission to install apps.
+* **Shows the watch apps on the phone.** The apps of your F-Droid repositories that run on your
+  watch's Android version and CPU, with what is already on the watch and what has an update.
+* **Installs on the watch.** A tap on the phone asks wearlet on the watch to install the app, with
+  the same checks as a tap on the watch. A new install is still confirmed on the watch.
+* **Keeps the repositories in step.** A repository added on the phone is sent to the watch with
+  its fingerprint, and the watch asks before adding it.
+
+What you need: a watch with Wear OS 3 or later (Android 11), the phone and the watch on the same
+Wi-Fi, and Wireless debugging turned on in the watch's developer options. The steps are at
+https://wearlet.gpm-apps.com/setup/.
+
+It talks to the watch over adb on your local network only; Bluetooth is planned. It is in English
+and Italian, independent and not affiliated with Google or with the F-Droid project.
+
+No account, no analytics, no advertising, no crash reporting. It contacts only the repositories
+you have switched on and your own watch. Free software under the GPL-3.0-or-later.</desc><license>GPL-3.0-or-later</license><categories>System</categories><category>System</category><web>https://wearlet.gpm-apps.com</web><source>https://gitlab.com/wearlet/wearlet</source><tracker>https://gitlab.com/wearlet/wearlet/-/issues</tracker><changelog>https://wearlet.gpm-apps.com/changelog/</changelog><author>Gabriele Proietti Mattia</author><marketversion></marketversion><marketvercode>18</marketvercode><package><version>2026.12.11</version><versioncode>18</versioncode><apkname>name.gpm.wearlet.companion_18.apk</apkname><hash type="sha256">6c9a4d7617b1039256e1a3da741f112b59119db54b77e9860071e5a1b6c0f39f</hash><size>11067955</size><sdkver>30</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>8a7bdfa78df849795cdcc969913d6cfd</sig><permissions>ACCESS_NETWORK_STATE,CHANGE_WIFI_MULTICAST_STATE,INTERNET,name.gpm.wearlet.companion.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.10</version><versioncode>17</versioncode><apkname>name.gpm.wearlet.companion_17.apk</apkname><hash type="sha256">3865565875aec413d2ebbd6160f7dbf95b04e9c29ff9a34ee955f4da139f580d</hash><size>11067955</size><sdkver>30</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>8a7bdfa78df849795cdcc969913d6cfd</sig><permissions>ACCESS_NETWORK_STATE,CHANGE_WIFI_MULTICAST_STATE,INTERNET,name.gpm.wearlet.companion.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package><package><version>2026.12.8</version><versioncode>15</versioncode><apkname>name.gpm.wearlet.companion_15.apk</apkname><hash type="sha256">c0773e253f3b1733d4c9b2c39f5e5811d35715e57d648821cb8ecb9152dc8d39</hash><size>10980375</size><sdkver>30</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-25</added><sig>8a7bdfa78df849795cdcc969913d6cfd</sig><permissions>ACCESS_NETWORK_STATE,CHANGE_WIFI_MULTICAST_STATE,INTERNET,name.gpm.wearlet.companion.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a,x86,x86_64</nativecode></package></application><application id="name.gpm.weathering"><id>name.gpm.weathering</id><added>2026-12-26</added><lastupdated>2026-12-26</lastupdated><name>weathering</name><summary>A radar-first weather app, in progress: the shell, nothing fetched yet</summary><desc>weathering is being built towards a radar you can trust at a glance: what has already
+happened drawn differently from what is only expected. **This version is the shell of that
+app, and it fetches no weather data at all.**
+
+What it does today:
+
+* Opens on the radar tab, and every one of the five tabs states what it will be and what it
+  knows now — which is nothing. No tile, no forecast, no alert.
+* A way to write in and read the answer, which is the one part that works end to end.
+
+What it does NOT do yet:
+
+* **No radar.** No tiles are fetched and none are cached.
+* **No forecast.** The models it will name — ECMWF, GFS, ICON, AROME — are not called.
+* **No alerts.** Nothing is watched and no notification is posted.
+* **No location is read**, which follows from the above rather than being a feature yet.
+
+The design it is being built to is public and unusually specific: observed and forecast
+frames never drawn alike, a nowcast and a forecast never blended into one line, the
+precipitation scale left as meteorological convention rather than themed, and one
+notification per event that retracts itself when the forecast it stated does not happen.
+None of that is in this build. It is listed here so that the versions are somewhere and the
+work is visible, not because it is ready to use.
+
+No account, and no advertising of any kind.
+
+This build sends two things to the developer's own server:
+crash reports, and a count of installs and updates. Nothing goes to Google, and no analytics
+company is involved. Both are on by default, are explained on the first launch before anything
+is sent, and can be turned off there or in Settings. The privacy policy has the details.</desc><license>Proprietary</license><categories>Science &amp; Education</categories><category>Science &amp; Education</category><web>https://weathering.gpm-apps.com</web><source></source><tracker></tracker><changelog>https://weathering.gpm-apps.com/changelog/</changelog><author>gpm-apps</author><marketversion></marketversion><marketvercode>208</marketvercode><antifeatures>Tracking</antifeatures><package><version>2026.12.16</version><versioncode>208</versioncode><apkname>name.gpm.weathering_208.apk</apkname><hash type="sha256">8aefd315afa51aae3976ae40ea7c20553b821a10996103820506000ba4717d4d</hash><size>22684710</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>f5da8561a589e7af075465a329be7ec3</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,WAKE_LOCK,name.gpm.weathering.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a</nativecode></package><package><version>2026.12.15</version><versioncode>198</versioncode><apkname>name.gpm.weathering_198.apk</apkname><hash type="sha256">4acdfb9cee362e0d62e0b47c0897dbbc39dcdce4c8bf7c5c872f4784a6386210</hash><size>22684714</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>f5da8561a589e7af075465a329be7ec3</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,WAKE_LOCK,name.gpm.weathering.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a</nativecode></package><package><version>2026.12.14</version><versioncode>188</versioncode><apkname>name.gpm.weathering_188.apk</apkname><hash type="sha256">309bd982862ac4b27ceec2a727a52acbdbd3815af90f4968083839abbcad8a3d</hash><size>22684714</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-26</added><sig>f5da8561a589e7af075465a329be7ec3</sig><permissions>ACCESS_COARSE_LOCATION,ACCESS_FINE_LOCATION,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,SCHEDULE_EXACT_ALARM,WAKE_LOCK,name.gpm.weathering.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions><nativecode>arm64-v8a,armeabi-v7a</nativecode></package></application></fdroid>
